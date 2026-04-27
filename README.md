@@ -28,3 +28,22 @@ jupyter lab
 
 ## No se incluye el modelo por tamaño
 Este se puede generar corriendo el archivo model_pipeline.py
+
+# 🚗 Predicción de precio de autos usados
+
+Aplicación desarrollada con **Python + Streamlit** para estimar el precio de vehículos usados mediante un modelo de regresión.
+
+## 📊 Modelo
+- Regresión lineal regularizada
+- Variables:
+  - model_year
+  - odometer
+  - cylinders
+  - is_4wd
+  - days_listed
+
+## ⚙️ Cómo ejecutar
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
