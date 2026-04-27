@@ -15,7 +15,9 @@ las siguientes librerias:
 - scipy
 - archivo "requerimets.txt" para compatibilidad y reproducción del código
 - EDA.ipynb
-
+- app.py
+- vehicles_us.xlsx
+- 
 ## Instalación
 
 ``` 
@@ -23,3 +25,6 @@ pip install -r requeriments.txt
 
 Uso
 jupyter lab
+
+## No se incluye el modelo por tamaño
+Este se puede generar corriendo el archivo model_pipeline.py
